@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-cvm/
+*.db
+*.sqlite*
+.bun-cache/
+.harness/
+.space-build/
+audits/
